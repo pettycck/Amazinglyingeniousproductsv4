@@ -1,0 +1,10 @@
+{
+  "description": "Discover and browse a curated list of categorized 3D-printed products and electronics, complete with pricing information for informed purchasing.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
