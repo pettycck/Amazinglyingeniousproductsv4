@@ -99,7 +99,7 @@ const categories = [
       {
         id: 'sewing-5',
         name: 'Wooden Stool / Small Table',
-        price: 70.00,
+        price: 80.00,
         image: woodenStoolImg,
         description: 'A handcrafted wooden stool with a clean, compact profile that works beautifully as extra seating, a bedside table, or a convenient display stand',
         features: ['Dimensions: 12in (W) x 12in (D) x 18in (H)', 'Strong plywood construction', 'Smooth natural wood finish', 'Compact and space-saving design', 'Versatile stool or side-table use'],
